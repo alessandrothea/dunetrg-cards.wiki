@@ -1,3 +1,14 @@
+# Setup pipe tools
+
+```
+git clone https://github.com/alessandrothea/dunetrg-pipes.git
+git clone https://github.com/alessandrothea/dunetrg-cards.git
+
+source dunetrg-pipes/setup_env.sh
+source dunetrg-cards/setup_env.sh
+```
+
+# Create work area
 ```
 create_larsoft_area.sh -v v10_20_03d00 trigsim_mark10_v10_20_03d00
 cd trigsim_mark10_v10_20_03d00/
@@ -12,4 +23,9 @@ git co thea/segmented_rawdigits
 mrb uc
 mrbsetenv
 ninja -C ${MRB_BUILDDIR} -k 0 install 
+```
+
+# Check
+```
+lar-piper.py vd_radiols_1x8x14_marley.yaml -n
 ```
