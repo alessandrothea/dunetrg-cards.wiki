@@ -19,11 +19,7 @@ cd dunereco/
 git checkout thea/single-apa
 cd ../dunetrigger/
 git checkout thea/segmented_rawdigits
-mrb uc
-mrb z
-mrb zd
-mrbsetenv
-mrb i --generator=ninja 
+rebuild_larsoft_area
 ```
 
 # Check
