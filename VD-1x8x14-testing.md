@@ -17,8 +17,7 @@ cd srcs/
 mrb g dunereco
 cd dunereco/
 git checkout thea/single-apa
-cd ../
-cd dunetrigger/
+cd ../dunetrigger/
 git checkout thea/segmented_rawdigits
 mrb uc
 mrb z
