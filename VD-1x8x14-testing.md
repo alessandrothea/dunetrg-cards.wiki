@@ -16,10 +16,10 @@ source setup_dunesw.sh
 cd srcs/
 mrb g dunereco
 cd dunereco/
-git co thea/single-apa
+git checkout thea/single-apa
 cd ../
 cd dunetrigger/
-git co thea/segmented_rawdigits
+git checkout thea/segmented_rawdigits
 mrb uc
 mrb z
 mrb zd
