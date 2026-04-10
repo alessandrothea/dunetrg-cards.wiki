@@ -10,8 +10,8 @@ source dunetrg-cards/setup_env.sh
 
 # Create LArSoft area
 ```
-create_larsoft_area.sh -v v10_20_03d00 trigsim_mark10_v10_20_03d00
-cd trigsim_mark10_v10_20_03d00/
+create_larsoft_area.sh -v v10_20_03d00 trigsim_v10_20_03d00
+cd trigsim_v10_20_03d00/
 source setup_dunesw.sh
 cd srcs/
 mrb g dunereco
