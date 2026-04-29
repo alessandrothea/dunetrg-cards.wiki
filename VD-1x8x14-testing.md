@@ -1,3 +1,5 @@
+Environment: SLC7 Apptainer 
+
 # Setup pipe tools
 
 ```
@@ -24,5 +26,5 @@ rebuild_larsoft_area
 
 # Check
 ```
-lar-piper.py vd_radiols_1x8x14_marley.yaml -n
+lar-piper.py vd_single_gamma_1x8x14.yaml -n
 ```
