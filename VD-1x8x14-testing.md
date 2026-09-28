@@ -18,6 +18,14 @@ source setup_dunesw.sh
 ```
 
 # Check
+
+Print a pipeline summary -- list of stages, number of events...
+```
+lar-piper.py vd-1x8x14_single_gamma.yaml -s
+```
+
+Print the list of `lar` calls in the pipeline card
 ```
 lar-piper.py vd-1x8x14_single_gamma.yaml -n
 ```
+
