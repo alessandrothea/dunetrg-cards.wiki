@@ -12,19 +12,12 @@ source dunetrg-cards/setup_env.sh
 
 # Create LArSoft area
 ```
-create_larsoft_area.sh -v v10_20_03d00 trigsim_v10_20_03d00
-cd trigsim_v10_20_03d00/
+create_larsoft_area.sh -v v10_22_00d01 v10_22_00d01
+cd v10_22_00d01/
 source setup_dunesw.sh
-cd srcs/
-mrb g dunereco
-cd dunereco/
-git checkout thea/single-apa
-cd ../dunetrigger/
-git checkout thea/segmented_rawdigits
-rebuild_larsoft_area
 ```
 
 # Check
 ```
-lar-piper.py vd_single_gamma_1x8x14.yaml -n
+lar-piper.py vd-1x8x14_single_gamma.yaml -n
 ```
